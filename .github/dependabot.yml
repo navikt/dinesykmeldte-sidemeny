@@ -11,6 +11,11 @@ updates:
 
   - package-ecosystem: github-actions
     directory: '/'
+    # Oppdater genererte arbeidsflyter samlet med Dependenator.
+    exclude-paths:
+      - ".github/workflows/dependenator.lock.yml"
+      - ".github/workflows/dependency-validation.yaml"
+      - ".github/workflows/dependenator-automerge.yaml"
     schedule:
       interval: daily
       time: '06:00'
@@ -24,6 +29,7 @@ updates:
         patterns:
           - '*'
         exclude-patterns:
+          - "navikt/dependenator*"
           - 'navikt/teamesyfo-github-actions-workflows*'
 
   - package-ecosystem: npm
