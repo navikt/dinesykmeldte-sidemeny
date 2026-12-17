@@ -5,7 +5,7 @@ on:
   merge_group:
     types: [checks_requested]
   push:
-    branches-ignore: ["main"]
+    branches-ignore: ["main", "gh-readonly-queue/**"]
 
 permissions:
   contents: read
