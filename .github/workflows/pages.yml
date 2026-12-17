@@ -19,6 +19,7 @@ jobs:
     steps:
       - uses: navikt/teamesyfo-github-actions-workflows/actions/setup-pnpm@main
         with:
+          node-version: "26"
           NPM_AUTH_TOKEN: ${{ secrets.READER_TOKEN }}
       - name: Build library
         run: pnpm build
