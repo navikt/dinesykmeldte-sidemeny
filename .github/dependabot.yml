@@ -18,7 +18,7 @@ updates:
       - ".github/workflows/dependenator-automerge.yaml"
     schedule:
       interval: daily
-      time: '06:00'
+      time: '00:46'
       timezone: Europe/Oslo
     ignore:
       # Upgrade the action together with the Changesets CLI.
@@ -36,7 +36,7 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
-      time: '06:00'
+      time: '00:46'
       timezone: Europe/Oslo
     commit-message:
       prefix: fix
