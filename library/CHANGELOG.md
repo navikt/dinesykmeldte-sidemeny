@@ -1,5 +1,11 @@
 # @navikt/dinesykmeldte-sidemeny
 
+## 8.1.0
+
+### Minor Changes
+
+- [#291](https://github.com/navikt/dinesykmeldte-sidemeny/pull/291) [`47e1e31`](https://github.com/navikt/dinesykmeldte-sidemeny/commit/47e1e316f866a757b56011b6d8301b6a9e67ebef) Thanks [@AudunSorheim](https://github.com/AudunSorheim)! - `PageContainer` og sideheaderen bruker nå Aksels layoutkomponenter (`Page.Block`, `HStack`, `Show`, `Hide`, `Box`) og Aksels breakpoints i stedet for egne media queries. Bredden der mobilmenyen tar over for sidemenyen er flyttet fra 960px til Aksels `lg` (1024px), og `headerRight` skjules på skjerm under `md` (768px) i stedet for 720px. Utskrift fungerer som før: menyene skjules, og sideheaderen, `headerRight` og innholdet skrives ut i full bredde.
+
 ## 8.0.1
 
 ### Patch Changes
